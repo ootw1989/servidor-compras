@@ -9,7 +9,6 @@ const PORT = process.env.PORT || 3000;
 
 app.use(cors());
 app.use(express.json());
-app.use(express.json());
 
 // 1. Anti-Bot Configurations
 const USER_AGENTS = [
